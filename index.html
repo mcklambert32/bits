@@ -24,10 +24,10 @@
   <!-- Inline favicon (no extra file needed) -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111110'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='44' font-weight='800' text-anchor='middle' fill='%23EFEBE3'%3Eb%3C/text%3E%3C/svg%3E">
 
-  <!-- Fonts: Archivo (small type) and Newsreader (headline) -->
+  <!-- Font: Archivo -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Newsreader:ital,opsz,wght@0,6..72,300;1,6..72,300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -41,7 +41,6 @@
       --ink-soft: var(--ink);
 
       --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
-      --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
       --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
     }
 
@@ -58,6 +57,7 @@
       font-family: var(--sans);
       font-weight: 400;
       line-height: 1.5;
+      text-transform: uppercase;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
     }
@@ -93,19 +93,18 @@
     }
     .wordmark svg { display: block; width: auto; height: 0.82em; margin: 0 auto; }
 
-    /* Headline: light serif, with one italic word */
+    /* Headline */
     .headline {
       margin: clamp(2.25rem, 6vh, 4rem) 0 0;
-      max-width: 16em;
-      font-family: var(--serif);
-      font-optical-sizing: auto;
-      font-weight: 300;
-      font-size: clamp(2.1rem, 4.7vw, 4.6rem);
-      line-height: 1.06;
-      letter-spacing: -0.018em;
+      max-width: 18em;
+      font-family: var(--sans);
+      font-weight: 500;
+      font-size: clamp(1.6rem, 3.6vw, 3.25rem);
+      line-height: 1.15;
+      letter-spacing: 0.01em;
       text-wrap: balance;
     }
-    .headline em { font-style: italic; }
+    .headline em { font-style: normal; }
 
     /* Signup */
     .signup {
@@ -122,7 +121,7 @@
       font-weight: 800;
       font-stretch: 115%;
       font-size: clamp(1.1rem, 1.4vw, 1.3rem);
-      letter-spacing: -0.03em;
+      letter-spacing: 0.02em;
       line-height: 1.2;
     }
 
@@ -316,7 +315,7 @@
           <p class="reason">Get first access</p>
           <div class="field">
             <label class="sr-only" for="email">Email address</label>
-            <input id="email" name="EMAIL" type="email" inputmode="email" autocomplete="email" placeholder="Email address" required>
+            <input id="email" name="EMAIL" type="email" inputmode="email" autocomplete="email" placeholder="Enter Email Address" required>
             <button type="submit">Join the list</button>
           </div>
           <div aria-hidden="true" style="position:absolute;left:-5000px;"><input type="text" name="b_a43a8255c82288c4b775a824a_1c4c922a61" tabindex="-1" value="" autocomplete="off"></div>
